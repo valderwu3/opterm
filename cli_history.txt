@@ -1,0 +1,592 @@
+
+# 2025-08-15 12:04:24.625284
++?
+
+# 2025-08-15 12:04:30.650329
++help
+
+# 2025-08-15 12:05:16.964884
++edfa connect 10.3.129.217
+
+# 2025-08-15 12:05:24.952147
++edfa connect 10.3.129.217 > edfa1
+
+# 2025-08-15 12:05:43.440729
++edfa1 set_gain 10
+
+# 2025-08-15 12:05:55.269401
++edfa1 show_edfa
+
+# 2025-08-15 12:06:55.607224
++edfa show_edfa
+
+# 2025-08-15 12:07:02.112191
++edfa1 show_edfa
+
+# 2025-08-15 12:07:26.066293
++edfa set_gain
+
+# 2025-08-15 12:07:31.955671
++edfa set_gain 1
+
+# 2025-08-15 12:07:36.783648
++edfa1 set_gain 1
+
+# 2025-08-15 12:08:01.546649
++edfa1 show_edfa
+
+# 2025-08-15 12:08:24.632110
++instances
+
+# 2025-08-15 12:08:31.243189
++exit
+
+# 2025-08-15 12:08:59.808900
++edfa 
+
+# 2025-08-15 12:09:17.836003
++edfa connect \
+
+# 2025-08-15 12:09:20.405820
++edfa connect 
+
+# 2025-08-15 12:09:35.243508
++edfa connect 10.3.129.217 
+
+# 2025-08-15 12:09:41.555994
++edfa connect 10.3.129.217 > edfa1
+
+# 2025-08-15 12:09:48.866906
++edfa1 
+
+# 2025-08-15 12:10:02.432432
++edfa1 show_edfa
+
+# 2025-08-15 12:10:10.900002
++edfa1 set_gain
+
+# 2025-08-15 12:10:17.234873
++edfa1 show_edfa
+
+# 2025-08-15 12:10:29.494908
++edfa1 show_edfa > edfa_info
+
+# 2025-08-15 12:58:30.213633
++edfa 
+
+# 2025-08-15 12:58:42.489748
++edfa connect 
+
+# 2025-08-15 12:58:57.890281
++edfa connect ip 10.3.129.217
+
+# 2025-08-15 12:59:05.559653
++edfa connect ip 10.3.129.217 > edfa1
+
+# 2025-08-15 12:59:13.201101
++edfa1 
+
+# 2025-08-15 12:59:21.971245
++edfa1 set_gain
+
+# 2025-08-15 12:59:32.969353
++edfa1 set_gain gain_value 10
+
+# 2025-08-15 12:59:40.217979
++edfa1 set_gain 10
+
+# 2025-08-15 12:59:54.299904
++edfa1 set_gain
+
+# 2025-08-15 13:09:06.417194
++exit
+
+# 2025-08-15 13:09:23.723645
++edfa 
+
+# 2025-08-15 13:10:02.982572
++edfa connect ip 10.3.129.217 username admin password 
+
+# 2025-08-15 13:10:24.412394
++edfa connect ip 10.3.129.217 username admin password Admin_123
+
+# 2025-08-15 13:10:59.265851
++edfa connect 10.3.129.217 admin Admin_123
+
+# 2025-08-15 13:11:35.557766
++edfa 
+
+# 2025-08-15 13:11:59.390819
++edfa connect 10.3.129.217 admin Admin_123
+
+# 2025-08-15 13:12:08.747514
++edfa connect 10.3.129.217 admin Admin_123 > edfa1
+
+# 2025-08-15 13:12:25.127176
++edfa1 show_edfa 1
+
+# 2025-08-15 13:12:39.915261
++edfa1 set_gain 10
+
+# 2025-08-15 13:12:51.336775
++exit
+
+# 2025-08-15 13:13:20.855541
++edfa connect 10.3.129.217 admin Admin_123 > edfa1
+
+# 2025-08-15 13:13:37.939339
++edfa1 set_gain 10
+
+# 2025-08-15 13:13:54.106830
++edfa1 show_edfa
+
+# 2025-08-15 13:13:56.361533
++edfa1 show_edfa 1
+
+# 2025-08-15 13:29:30.415100
++exit
+
+# 2025-08-15 13:29:50.049087
++edfa 
+
+# 2025-08-15 13:29:57.929925
++edfa connect 10.3.129.217
+
+# 2025-08-15 13:30:05.675254
++edfa connect 10.3.129.217 > edfa1
+
+# 2025-08-15 13:30:22.945344
++edfa1 
+
+# 2025-08-15 13:30:34.062979
++edfa1 set_gain 10
+
+# 2025-08-15 13:30:46.991670
++edfa1 show_edfa 1
+
+# 2025-08-15 13:31:07.132971
++edfa show_edfa
+
+# 2025-08-15 13:31:27.703931
++edfa show_edfa 1
+
+# 2025-08-15 13:32:07.293533
++edfa1 show_edfa
+
+# 2025-08-15 13:36:20.273463
++edfa1 show_edfa 1
+
+# 2025-08-15 13:36:36.288000
++edfa1 set_gain 10
+
+# 2025-08-15 13:39:03.870909
++exit
+
+# 2025-08-15 13:39:54.105439
++edfa connect 10.3.120.12 admin Admin_123 > edfa1
+
+# 2025-08-15 13:40:02.290889
++edfa1 show_edfa 1
+
+# 2025-08-15 13:40:06.788820
++edfa1 show_edfa
+
+# 2025-08-15 13:40:19.416048
++edfa1 show_edfa 1
+
+# 2025-08-15 13:40:31.607440
++edfa1 set_gain 10
+
+# 2025-08-15 13:41:37.457741
++edfa1 show_edfa 1
+
+# 2025-08-15 13:44:45.575328
++edfa1 show_edfa
+
+# 2025-08-15 13:52:08.448048
++edfa show_edfa
+
+# 2025-08-15 13:52:11.483377
++edfa show_edfa 1
+
+# 2025-08-15 13:52:15.550958
++edfa1 show_edfa 1
+
+# 2025-08-15 13:52:43.768920
++edfa connect 10.3.120.12 admin Admin_123 > edfa
+
+# 2025-08-15 13:52:48.926018
++edfa
+
+# 2025-08-15 13:53:01.150893
++edfa show_edfa 1
+
+# 2025-08-15 13:53:03.602364
++edfa show_edfa
+
+# 2025-08-15 13:53:08.342354
++edfa connect 10.3.120.12 admin Admin_123 > edfa1
+
+# 2025-08-15 13:53:15.863469
++edfa connect 10.3.120.12 admin Admin_123 > edfa3
+
+# 2025-08-15 13:53:26.749728
++edfa3
+
+# 2025-08-15 13:53:32.505217
++edfa connect 10.3.120.12 admin Admin_123 > edfa3
+
+# 2025-08-15 13:53:38.054150
++edfa3
+
+# 2025-08-15 13:56:38.404385
++edfa1
+
+# 2025-08-15 13:56:44.462857
++edfa1 set_gain 10
+
+# 2025-08-15 13:57:59.074207
++exit
+
+# 2025-08-15 14:00:19.610528
++help
+
+# 2025-08-15 14:01:09.940467
++edfa connect 10.3.129.217 admin Admin_123 > edfa1
+
+# 2025-08-15 14:01:31.284684
++edfa1 show_edfa 1
+
+# 2025-08-15 14:01:35.161193
++edfa1 show_edfa
+
+# 2025-08-15 14:01:43.892041
++edfa1 set_gain 10
+
+# 2025-08-15 14:01:56.247514
++edfa connect 10.3.129.217 admin Admin_123 > edfa
+
+# 2025-08-15 14:02:08.664105
++edfa connect 10.3.129.217 admin Admin_123 > edfa2
+
+# 2025-08-15 14:02:14.234444
++edfa1 set_gain 10
+
+# 2025-08-15 14:02:23.230652
++edfa1 show_edfa 
+
+# 2025-08-15 14:03:02.794331
++help
+
+# 2025-08-15 14:07:06.873089
++exit
+
+# 2025-08-15 14:08:06.908386
++wss add_channel 1 19500 12 15 15
+
+# 2025-08-15 14:08:36.373892
++wss add_channel channel_id 1 wavelength 19500 input_port 1 output_port 2
+
+# 2025-08-15 14:09:11.018437
++wss connect 10.3.129.217
+
+# 2025-08-15 14:09:18.894306
++wss connect 10.3.129.217 > wss1
+
+# 2025-08-15 14:09:39.882127
++wss1 add_channel channel_id 1 wavelength 19500 input_port 1 output_port 2
+
+# 2025-08-15 14:10:03.559313
++wss1 add_channel channel_id 1 wavelength 15300 input_port 1 output_port 2
+
+# 2025-08-15 14:10:40.334979
++wss remove_channel 1
+
+# 2025-08-15 14:10:45.430841
++wss1 remove_channel 1
+
+# 2025-08-15 14:11:03.898376
++wss1 remove_channel channel_id 10
+
+# 2025-08-15 14:11:47.213679
++wss1 list_channels
+
+# 2025-08-15 14:12:08.496191
++wss1 add_channel channel_id 1 wavelength 15300 input_port 1 output_port 2
+
+# 2025-08-15 14:12:10.788183
++wss1 list_channels
+
+# 2025-08-15 14:12:23.809542
++wss1 
+
+# 2025-08-15 14:15:33.176318
++exit
+
+# 2025-08-15 14:15:49.618854
++edfa set_gain gain_value 10
+
+# 2025-08-15 14:16:21.605830
++edfa connect ip 10.3.129.217 username admin password Admin_123
+
+# 2025-08-15 14:16:40.479529
++edfa connect ip 10.3.129.217 username admin password Admin_123 > edfa1
+
+# 2025-08-15 14:18:35.907677
++exit
+
+# 2025-08-15 14:19:06.849927
++edfa connect ip 10.3.129.217 username admin password Admin
+
+# 2025-08-15 14:19:12.388304
++edfa connect ip 10.3.129.217 username admin password Admin > edfa1
+
+# 2025-08-15 14:19:29.213945
++exit
+
+# 2025-08-15 14:26:20.734669
++wss connect ip 10.3.129.217 username admin password Admin_123
+
+# 2025-08-15 14:26:46.791254
++exit
+
+# 2025-08-15 14:26:58.540227
++wss connect ip 10.3.129.217 username admin password Admin_123
+
+# 2025-08-15 14:30:01.517095
++exit
++
+
+# 2025-08-15 14:30:04.021549
++exit
+
+# 2025-08-15 14:30:58.904471
++edfa connect ip 10.3.129.217 username admin password Admin_123 > edfa1
+
+# 2025-08-15 14:31:09.159771
++edfa1 set_gain 10
+
+# 2025-08-15 14:31:17.856176
++edfa1 set_gain gain_value 10
+
+# 2025-08-15 14:32:37.567288
++wss add_channel channel_id 1 wavelength 10 input_port 1 output_port 2 attenuation 10
+
+# 2025-08-15 14:32:41.959279
++wss1 add_channel channel_id 1 wavelength 10 input_port 1 output_port 2 attenuation 10
+
+# 2025-08-15 14:33:26.625631
++wss connect ip 10.3.129.217 username admin password 10033 port_count 8
+
+# 2025-08-15 14:33:32.622023
++wss connect ip 10.3.129.217 username admin password 10033 port_count 8 > wss1
+
+# 2025-08-15 14:34:14.932449
++wss1 add_channel channel_id 1 wavelength 15300 input_port 1 output_port 2 attenuation 0.8
+
+# 2025-08-15 14:34:24.433323
++wss1 list_channels
+
+# 2025-08-15 14:34:34.554634
++wss1 reset_all
+
+# 2025-08-15 14:34:46.294770
++wss1 show_wss
+
+# 2025-08-15 14:34:54.002665
++wss1 add_channel channel_id 1 wavelength 15300 input_port 1 output_port 2 attenuation 0.8
+
+# 2025-08-15 14:34:56.149344
++wss1 show_wss
+
+# 2025-08-15 14:35:13.214447
++wss1 reset_all
+
+# 2025-08-15 14:35:48.708030
++wss1 add_channel channel_id 1 wavelength 10 input_port 1 output_port 2 attenuation 10
+
+# 2025-08-15 14:35:53.937894
++wss1 add_channel channel_id 2 wavelength 10 input_port 1 output_port 2 attenuation 10
+
+# 2025-08-15 14:36:04.220500
++wss1 list_channels
+
+# 2025-08-15 14:39:59.436946
++exit
+
+# 2025-08-15 14:42:48.359729
++edfa connect ip admin password admin
+
+# 2025-08-15 14:42:59.402743
++edfa connect ip admin password admin > aedfa
+
+# 2025-08-15 14:43:14.352012
++aedfa set_gain gain_value 10
+
+# 2025-08-15 14:43:27.712533
++aedfa set_gain gain_value 1
+
+# 2025-08-15 14:43:31.415359
++aedfa set_gain gain_value 30
+
+# 2025-08-15 14:43:36.885213
++aedfa set_gain gain_value 40
+
+# 2025-08-15 14:43:40.358477
++aedfa set_gain gain_value 15
+
+# 2025-08-15 14:47:48.746462
++edfa connect ip admin password admin > aedfa 1
+
+# 2025-08-15 14:47:54.734191
++aedfa 1
+
+# 2025-08-15 14:49:24.038171
++exit
+
+# 2025-08-15 14:50:11.310939
++edfa connect ip 192.19.22.33 username admin password admin > 1
+
+# 2025-08-15 14:54:04.585766
++wss add_channel channel_id 100 wavelength 159300 input_port 100 output_port 89 attenuation 10
+
+# 2025-08-15 14:54:42.273180
++wss connect ip 10.3.129.217 username admin password 10 port_count 10
+
+# 2025-08-15 14:54:55.380302
++wss connect ip 10.3.129.217 username admin password 10 port_count 10 > awss
+
+# 2025-08-15 14:55:04.220133
++awss list_channels
+
+# 2025-08-15 14:55:33.450437
++awss add_channel channel_id 1 wavelength 18900 input_port 23 output_port 9 attenuation 90
+
+# 2025-08-15 14:55:43.298756
++awss add_channel channel_id 1 wavelength 18900 input_port 3 output_port 9 attenuation 90
+
+# 2025-08-15 14:55:50.513461
++awss list_channels
+
+# 2025-08-15 14:56:04.137914
++wss connect ip 10.3.129.217 username admin password 10 port_count 10 > bwss
+
+# 2025-08-15 14:56:11.432185
++bwss list_channels
+
+# 2025-08-15 14:56:47.197582
++bwss add_channel channel_id 1 wavelength 10 input_port 90 output_port 90 attenuation 6
+
+# 2025-08-15 14:59:16.538768
++edfa connect ip 192.19.22.33 username admin password admin > aedfa
+
+# 2025-08-15 15:03:46.162366
++exit
+
+# 2025-08-15 15:13:03.886509
++edfa connect ip 10.3.129.217
+
+# 2025-08-15 15:13:10.800426
++edfa connect ip 10.3.129.217 username
+
+# 2025-08-15 15:13:38.436725
++wss connect ip 10.3.129.217 port_count 5
+
+# 2025-08-15 15:14:11.030743
++wss connect ip 10.3.129.217 port_count 5 > awss
+
+# 2025-08-15 15:17:00.738665
++exit
+
+# 2025-08-15 15:17:26.880710
++edfa connect ip 10.3.129.217 > edfa 1
+
+# 2025-08-15 15:17:38.074371
++edfa connect ip 10.3.129.217 > a edfa
+
+# 2025-08-15 15:20:37.852554
++exit
+
+# 2025-08-15 15:20:45.376265
++edfa connect ip 10.3.129.217 > a edfa
+
+# 2025-08-15 15:22:49.766246
++exit
+
+# 2025-08-15 15:22:55.315851
++edfa connect ip 10.3.129.217 > a edfa
+
+# 2025-08-15 15:24:52.915849
++edfa connect ip 10.3.129.217 > edfa1
+
+# 2025-08-15 15:28:22.978597
++edfa connect ip 10.3.129.217 > aedfa
+
+# 2025-08-15 15:28:38.550184
++aedfa set_gain gain_value 10
+
+# 2025-08-15 15:29:02.247856
++edfa connect ip 10.3.129.217 > bedfa
+
+# 2025-08-15 15:31:12.532306
++edfa1 connect ip 10.3.129.217 username admin password 1000
+
+# 2025-08-15 15:37:00.186865
++exit
+
+# 2025-08-15 15:37:37.467543
++edfa connect ip 10.3.129.217 username admin
+
+# 2025-08-15 15:38:17.883459
++edfa1 connect ip 12121212
+
+# 2025-08-15 15:38:32.198916
++edfa1
+
+# 2025-08-15 15:39:06.034181
++edfa1 set_gain gain_value 10
+
+# 2025-08-15 15:40:24.645875
++?
+
+# 2025-08-15 15:43:09.388734
++edfa1 set_gain gain_value 10 
+
+# 2025-08-15 15:43:53.822511
++edfa show_edfa id 1 
+
+# 2025-08-15 15:44:05.639932
++edfa1 set_gain gain_value 10
+
+# 2025-08-15 15:44:43.596648
++exit
+
+# 2025-08-15 15:45:03.075967
++edfa connect ?
+
+# 2025-08-15 15:45:11.159831
++edfa connect
+
+# 2025-08-15 15:45:25.230578
++edfa connect ?
+
+# 2025-08-15 15:45:31.265405
++edfa set_gain ?
+
+# 2025-08-15 15:45:34.354477
++edfa set_gain?
+
+# 2025-08-15 15:45:43.221624
++wss ?
+
+# 2025-08-15 15:46:06.711860
++wss add_channel?
+
+# 2025-08-15 15:46:43.524381
++wss ?
+
+# 2025-08-15 15:46:47.759556
++wss add_channel?
+
+# 2025-08-15 15:46:55.127081
++wss add_channel channel_id 1 ?
